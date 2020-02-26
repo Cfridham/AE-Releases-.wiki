@@ -1,8 +1,8 @@
 NEW FEATURE LAUNCH: AOP changes  
 Targeted Release: {2/27/2020}
-WHAT ARE WE LAUNCHING?
-•	Send Error Report
-•	CenturyLink Tier 1 P1 Search Sales NC
+# WHAT ARE WE LAUNCHING?
+•	## Send Error Report
+## •	CenturyLink Tier 1 P1 Search Sales NC
 Description:
 Send Error Report: We should update the Send Error Report and instead of asking questions on click, we should only ask agent to confirm with below messages. “Are you sure you want to send the error report to App Support?“ We should send out email to appsupport@centerfield.com & noc@centerfield.com
 
