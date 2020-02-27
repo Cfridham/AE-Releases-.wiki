@@ -29,11 +29,10 @@
 * QA sign off : Yes 
 * Any training materials required:N/A
 
-* ## Deployment Time & Plan: 10pm 
+* **Deployment Time & Plan**: 10pm 
 
-**## Risks**
-**Agents will not be able to process orders **
+** Risks**: Agents will not be able to process orders **
 
-* Rollback Plan: Rollback to master version 
+* **Rollback Plan**: Rollback to master version 
 
-* Post Deployment Monitoring: Erik will be covering it 
+* **Post Deployment Monitoring**: Erik will be covering it 
