@@ -5,10 +5,15 @@
 
 **Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19239/tab/release-report-all-issues**
 
-## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES<Identify the interdependent system> AOP, Product Search & Order Processing 
+## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES
+* <Identify the interdependent system> AOP, Product Search & Order Processing 
+
 **Potential Impact**<Identify the potential impact. Potential impacts may be to the system, process, or its inputs and outputs including updates, reports, replication, performance, etc. > Main functionality of AOP will be impacted
+
 **Person to Notify** <Identify the person to notify of the planned installation> Ervin (Already done)
+
 **Notification Date**<Document the date > 2/26
+
 * Applications:AOP, Product Search & Order processing 
 
 **Resources:**
