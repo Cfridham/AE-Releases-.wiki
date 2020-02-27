@@ -2,7 +2,7 @@
 * > Send Error Report 
 * > AOP ATT TV Promotions 
 
-Type of Release : Production 
+**Type of Release : Production **
 
 ## Ticket : https://centerfieldmedia.atlassian.net/browse/CF-8054
 
@@ -22,7 +22,7 @@ Type of Release : Production
 
 ## Resources:
 * Product : Rakesh/Aniketh 
-* Dev: Tommy
+* Dev: Tommy 
 * QA : Snita 
 * DW : N/A
 
