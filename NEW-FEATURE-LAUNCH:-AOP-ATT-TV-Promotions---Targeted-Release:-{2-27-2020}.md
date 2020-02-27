@@ -13,10 +13,10 @@ QA : Snita
 DW
 
 ### Checklist : 
-Code Reviews : 
-Unit Testing:
-Integration testing:
-QA sign off : 
+* Code Reviews : 
+* Unit Testing:
+* Integration testing:
+* QA sign off : 
 
 
 ## Deployment Plan:
