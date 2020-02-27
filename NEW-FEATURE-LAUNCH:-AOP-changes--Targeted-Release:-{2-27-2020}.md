@@ -14,6 +14,13 @@ Dev: Erik Estrada
 QA: Eugene
 DW
 
+### Checklist : 
+* Code Reviews : 
+* Unit Testing:
+* Integration testing:
+* QA sign off : 
+
+
 Deployment Time & Plan:
 
 
