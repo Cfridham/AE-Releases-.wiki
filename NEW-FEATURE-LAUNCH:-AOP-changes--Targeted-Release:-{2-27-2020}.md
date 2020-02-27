@@ -8,11 +8,11 @@ Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19239
 
 Applications:
 
-Product Dev Team 👍 
-Product : Aniketh/Rakesh
-Dev: Erik Estrada
-QA: Eugene
-DW
+Resources:
+* Product : Aniketh/Rakesh
+* Dev: Erik Estrada
+* QA: Eugene
+* DW
 
 ### Checklist : 
 * Code Reviews : 
