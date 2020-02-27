@@ -8,10 +8,8 @@
 
 ## Applications: Agent Scripting 
 
-## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES
-* <Identify the interdependent system> : No
-* **Potential Impact**
-* <Identify the potential impact. Potential impacts may be to the system, process, or its inputs and outputs including updates, reports, replication, performance, etc. > N/A
+## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES* <Identify the interdependent system> : No
+* **Potential Impact** <Identify the potential impact. Potential impacts may be to the system, process, or its inputs and outputs including updates, reports, replication, performance, etc. > N/A
 
 **Person to Notify**
 <Identify the person to notify of the planned installation> N/A
