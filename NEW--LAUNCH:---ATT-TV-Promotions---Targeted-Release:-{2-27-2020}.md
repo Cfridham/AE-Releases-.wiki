@@ -28,13 +28,13 @@ QA : Snita
 DW : N/A
 
 ### Checklist : 
-* Code Reviews : 
-* Unit Testing:
-* Integration testing:
-* QA sign off : 
+* Code Reviews : No (To make it to deadline)
+* Unit Testing: No (To make it to deadline)
+* Integration testing: No
+* QA sign off : Yes 
 
 
-## Deployment Plan:
+## Deployment Plan: rc-1.3.0-send-error-report
 
 ## Risk 
 Backup branch created (A copy to S3) 
