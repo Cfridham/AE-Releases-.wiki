@@ -14,11 +14,9 @@
 
 **Notification Date**<Document the date > 2/26
 
-* Applications:AOP, Product Search & Order processing 
-
 **Resources:**
 * Product : Aniketh/Rakesh
-* Dev: Erik Estrada
+* Dev: Erik Estrada, Oscar respushed again w/o send error report
 * QA: Eugene
 * DW : N/A (No orders will be placed)
 
