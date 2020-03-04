@@ -1,13 +1,16 @@
 
 # WHAT ARE WE LAUNCHING?
-
+* RCC Disclosures 
+* Drivers License Option
+* Qology in script(ATT)
+* Error on moving orders 
 
 **Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19261/tab/release-report-all-issues
 
 ## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES
 * <Identify the interdependent system> 
 
-**Potential Impact**<Identify the potential impact. 
+**Potential Impact**<Identify the potential impact>
 
 **Person to Notify** <Identify the person to notify of the planned installation> 
 
