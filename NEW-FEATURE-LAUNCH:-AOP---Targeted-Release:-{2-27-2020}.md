@@ -1,6 +1,5 @@
 
 # WHAT ARE WE LAUNCHING?
-* Send Error Report (AOP)
 * CenturyLink Tier 1 P1 Search Sales NC
 
 **Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19239/tab/release-report-all-issues**
