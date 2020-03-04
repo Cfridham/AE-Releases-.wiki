@@ -2,7 +2,7 @@
 # WHAT ARE WE LAUNCHING?
 
 
-**Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19262/tab/release-report-all-issues
+**Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19261/tab/release-report-all-issues
 
 ## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES
 * <Identify the interdependent system> 
