@@ -17,7 +17,7 @@
 **Notification Date**<Document the date > 3/4/2020
 
 **Resources:**
-* Product : 
+* Product : Aniketh/Rakesh
 * Dev: Erik
 * QA: Eugene
 * DW : N/a
