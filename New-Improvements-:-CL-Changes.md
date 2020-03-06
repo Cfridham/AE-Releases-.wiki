@@ -12,7 +12,7 @@
 
 **Potential Impact**<Identify the potential impact> Agents will be able to process orders 
 
-**Person to Notify** <Identify the person to notify of the planned installation> Already done 
+**Person to Notify** <Identify the person to notify of the planned installation> Business -Already done - Ridham 
 
 **Notification Date**<Document the date > 3/4/2020
 
@@ -27,11 +27,12 @@
 * Unit Testing: Yes 
 * Integration testing: Yes
 * QA sign off : Yes 
-* Any training materials required: Yes sent out already
+* Any training materials required: Yes sent out already- Ridham 
 
 * **Deployment Time & Plan**: 
 10 pm on 3/5/2020
-
+https://github.com/centerfieldmedia/Centerfield.AOP/tree/rc-1.26.0-cl_disclosures_send_error
+https://github.com/centerfieldmedia/Centerfield.Nova.Services/tree/rc-1.26.0-cl_disclosures
 
 
 ** Risks**: Agents will not be able to process orders **
