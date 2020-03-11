@@ -11,19 +11,19 @@
 
 **Person to Notify** <Identify the person to notify of the planned installation> Ervin (Already done)
 
-**Notification Date**<Document the date > 3/11
+**Notification Date**<Document the date > 3/10
 
 **Resources:**
 * Product : Aniketh/Rakesh
 * Dev: Erik Estrada, 
-* QA: Snita
+* QA: Eugene 
 * DW : N/A (No orders will be placed)
 
 ### Readiness  Checklist : 
-* Code Reviews : 
-* Unit Testing: 
-* Integration testing:  
-* QA sign off : 
+* Code Reviews : Yes 
+* Unit Testing:  yes 
+* Integration testing:  yes 
+* QA sign off : Yes 
 * Any training materials required:N/A
 
 * **Deployment Time & Plan**: 10pm 
