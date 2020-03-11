@@ -2,25 +2,25 @@
 # WHAT ARE WE LAUNCHING?
 * Call Scoring Algorithm
 
-**Release page : **
+**Release page 1: Push Call Scoring API  & RC consumer API to see cache is populating with Keywords. 
 
 ## SOFTWARE APPLICATION/SYSTEM INTER DEPENDENCIES
-* <Identify the interdependent system> 
+* <Identify the interdependent system> TR, DE, RING Center, Druid, management 
 
 **Potential Impact**<Identify the potential impact. Potential impacts may be to the system, process, or its inputs and outputs including updates, reports, replication, performance, etc. > 
 
-**Person to Notify** <Identify the person to notify of the planned installation> Ervin (Already done)
+**Person to Notify** <Identify the person to notify of the planned installation> 
 
 **Notification Date**<Document the date > 3/11
 
 **Resources:**
 * Product : Aniketh/Rakesh
-* Dev:  
-* QA: 
-* DW : 
+* Dev:  Connor 
+* QA:  Eugene 
+* DW : Sai 
 
 ### Readiness  Checklist : 
-* Code Reviews : 
+* Code Reviews : Yes 
 * Unit Testing: 
 * Integration testing:  
 * QA sign off : 
