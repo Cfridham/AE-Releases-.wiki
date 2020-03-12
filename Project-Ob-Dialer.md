@@ -1,6 +1,7 @@
 
 # WHAT ARE WE LAUNCHING?
-**Release 1 Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19262/tab/release-report-all-issues
+**Release 1**
+ Release page : https://centerfieldmedia.atlassian.net/projects/CF/versions/19262/tab/release-report-all-issues
 - SCB phase 3 stories 
 - Ob validation 
 
