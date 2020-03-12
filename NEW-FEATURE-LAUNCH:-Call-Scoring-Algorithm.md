@@ -31,6 +31,6 @@
 ** Risks**: **
 
 * **Rollback Plan**: Rollback to master version 
-## Rolled back RC consumer 
+* Rolled back RC consumer 
 
 * **Post Deployment Monitoring**: 
