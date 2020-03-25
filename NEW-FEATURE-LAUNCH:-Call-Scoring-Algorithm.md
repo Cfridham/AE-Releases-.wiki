@@ -31,9 +31,9 @@
 * **Deployment Time & Plan**: Release 1 : 3/12/20 at 10 am 
                               Release 2: 3/24/20 at 10 pm
 
-** Risks**: **
+** Risks**: ** negligible, as the code change was just to add another value to call context
 
 * **Rollback Plan**: Rollback to master version 
 * Rolled back RC consumer 
 
-* **Post Deployment Monitoring**: 
+* **Post Deployment Monitoring**: Connor will see if call session cache entries contain the new field
