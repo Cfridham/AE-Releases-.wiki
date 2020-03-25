@@ -23,9 +23,9 @@
 
 ### Readiness  Checklist : 
 * Code Reviews : Yes 
-* Unit Testing: 
+* Unit Testing: Yes 
 * Integration testing:  
-* QA sign off : 
+* QA sign off : Yes
 * Any training materials required:N/A
 
 * **Deployment Time & Plan**: Release 1 : 3/12/20 at 10 am 
